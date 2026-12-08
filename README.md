@@ -1,7 +1,7 @@
 # ⏰ QR Alarm
 
-[![Build APK](https://github.com/lucadomenico1/qr_alarm./actions/workflows/build.yml/badge.svg)](https://github.com/lucadomenico1/qr_alarm./actions/workflows/build.yml)
-[![Ultima release](https://img.shields.io/github/v/release/lucadomenico1/qr_alarm.?label=release)](https://github.com/lucadomenico1/qr_alarm./releases/latest)
+[![Build APK](https://github.com/lucadomenico1/qr-alarm/actions/workflows/build.yml/badge.svg)](https://github.com/lucadomenico1/qr-alarm/actions/workflows/build.yml)
+[![Ultima release](https://img.shields.io/github/v/release/lucadomenico1/qr-alarm?label=release)](https://github.com/lucadomenico1/qr-alarm/releases/latest)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
 
@@ -22,7 +22,7 @@ Una sveglia Android che **non si spegne finché non ti alzi**: per farla smetter
 
 ## Download
 
-Scarica l'ultima versione dell'APK dalla pagina delle **[Release](https://github.com/lucadomenico1/qr_alarm./releases/latest)**.
+Scarica l'ultima versione dell'APK dalla pagina delle **[Release](https://github.com/lucadomenico1/qr-alarm/releases/latest)**.
 
 Ogni push su `main` viene anche compilato automaticamente da GitHub Actions: l'APK di sviluppo si trova tra gli artifact della build.
 
