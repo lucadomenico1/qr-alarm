@@ -19,6 +19,8 @@ Una sveglia Android che **non si spegne finché non ti alzi**: per farla smetter
 - 🕐 Selettore dell'orario in stile Cupertino
 - 📷 Risveglio automatico di schermo e fotocamera quando la sveglia suona
 - 🔒 Nessun modo di chiudere la schermata della sveglia senza il QR code
+- ⏱️ Stato sempre visibile: mostra quanto manca alla sveglia e permette di disattivarla o riprogrammarla
+- ❌ Avviso immediato se inquadri un QR code diverso da quello registrato
 
 ## Download
 
@@ -35,13 +37,20 @@ Ogni push su `main` viene anche compilato automaticamente da GitHub Actions: l'A
 
 ## Struttura
 
-```
+~~~
 lib/
-├── main.dart            Avvio dell'app e apertura della schermata quando la sveglia suona
-├── models/              Impostazioni della sveglia (Isar)
-├── screens/             Home, registrazione del QR, schermata della sveglia che suona
-└── services/            Database e permessi
-```
+├── main.dart                 Avvio dell'app e apertura della schermata quando la sveglia suona
+├── models/                   Impostazioni della sveglia salvate con Isar
+├── screens/                  Home, registrazione del QR, schermata della sveglia che suona
+├── services/
+│   ├── alarm_service.dart    Unico punto di accesso al plugin alarm (programma, ferma, legge lo stato)
+│   ├── database_service.dart Lettura e scrittura delle impostazioni
+│   └── permission_service.dart Permessi di fotocamera, notifiche e sovrapposizione
+└── utils/
+    └── alarm_time.dart       Calcolo del prossimo orario e testi "tra X min" (funzioni pure)
+test/
+└── alarm_time_test.dart      Test unitari della logica degli orari
+~~~
 
 ## Avvio in locale
 
@@ -49,3 +58,11 @@ lib/
 flutter pub get
 flutter run
 ```
+
+## Test
+
+~~~bash
+flutter test
+~~~
+
+I test girano anche su GitHub Actions a ogni push, insieme all'analisi statica e alla build dell'APK.
