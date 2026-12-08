@@ -1,16 +1,30 @@
 # ⏰ QR Alarm
 
+[![Build APK](https://github.com/lucadomenico1/qr_alarm./actions/workflows/build.yml/badge.svg)](https://github.com/lucadomenico1/qr_alarm./actions/workflows/build.yml)
+[![Ultima release](https://img.shields.io/github/v/release/lucadomenico1/qr_alarm.?label=release)](https://github.com/lucadomenico1/qr_alarm./releases/latest)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
+
 Una sveglia Android che **non si spegne finché non ti alzi**: per farla smettere devi scansionare un QR code che hai scelto tu, magari attaccato in bagno o in cucina.
 
 ## Come funziona
 
 1. **Registra il tuo QR code**: scansioni un codice qualsiasi, che diventa la tua "chiave" per spegnere la sveglia.
 2. **Imposta l'orario** e, se vuoi, la suoneria.
-3. **Quando suona** si apre la schermata con la fotocamera e non si torna indietro: la sveglia si ferma solo inquadrando il codice giusto.
+3. **Quando suona** lo schermo si riaccende, si apre la fotocamera e non si torna indietro: la sveglia si ferma solo inquadrando il codice giusto.
+
+## Caratteristiche
+
+- 🌙 Tema scuro in stile iOS
+- 🕐 Selettore dell'orario in stile Cupertino
+- 📷 Risveglio automatico di schermo e fotocamera quando la sveglia suona
+- 🔒 Nessun modo di chiudere la schermata della sveglia senza il QR code
 
 ## Download
 
-L'APK pronto da installare si trova in [`apk/qr_alarm_v1.0.0.apk`](apk/qr_alarm_v1.0.0.apk).
+Scarica l'ultima versione dell'APK dalla pagina delle **[Release](https://github.com/lucadomenico1/qr_alarm./releases/latest)**.
+
+Ogni push su `main` viene anche compilato automaticamente da GitHub Actions: l'APK di sviluppo si trova tra gli artifact della build.
 
 ## Stack
 
